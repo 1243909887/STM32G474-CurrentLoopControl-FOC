@@ -1,0 +1,36 @@
+# --- Keil MDK 编译产物 ---
+*.o
+*.d
+*.crf
+*.dep
+*.axf
+*.hex
+*.bin
+*.out
+*.iex
+*.lst
+*.map
+*.htm
+*.build_log.htm
+*.lnp
+*.scvd
+
+# --- Keil MDK 用户配置（每台机器不同） ---
+*.uvguix.*
+
+# --- Keil MDK 运行时 ---
+RTE/
+DebugConfig/
+
+# --- J-Link 日志 ---
+JLinkLog.txt
+
+# --- STM32CubeMX ---
+*.mxproject
+
+# --- VS Code ---
+.vscode/
+
+# --- 操作系统杂项 ---
+Thumbs.db
+Desktop.ini
